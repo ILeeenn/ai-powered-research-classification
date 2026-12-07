@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+*.ipynb
+data/
+outputs/
+models/
+private/
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.pt
+*.safetensors
